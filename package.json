@@ -1,33 +1,37 @@
 {
-  "name": "events",
-  "version": "3.3.0",
+  "name": "events-sync",
+  "version": "1.2.0",
   "description": "Node's event emitter for all engines.",
   "keywords": [
     "events",
+    "sync",
+    "events-sync",
     "eventEmitter",
     "eventDispatcher",
     "listeners"
   ],
-  "author": "Irakli Gozalishvili <rfobic@gmail.com> (http://jeditoolkit.com)",
+  "author": "Dale Ruppe <dale.ruppe2026@outlook.com>",
   "repository": {
     "type": "git",
-    "url": "git://github.com/browserify/events.git",
-    "web": "https://github.com/browserify/events"
+    "url": "git://github.com/EVENTS-SYNC/events-sync.git",
+    "web": "https://github.com/EVENTS-SYNC/events-sync"
   },
   "bugs": {
-    "url": "http://github.com/browserify/events/issues/"
+    "url": "http://github.com/EVENTS-SYNC/events-sync/issues/"
   },
   "main": "./events.js",
   "engines": {
-    "node": ">=0.8.x"
+    "node": ">=14"
+  },
+  "dependencies": {
+    "functions-have-names": "^1.2.3",
+    "has": "^1.0.4",
+    "has-symbols": "^1.1.0",
+    "isarray": "^2.0.5"
   },
   "devDependencies": {
-    "airtap": "^1.0.0",
-    "functions-have-names": "^1.2.1",
-    "has": "^1.0.3",
-    "has-symbols": "^1.0.1",
-    "isarray": "^2.0.5",
-    "tape": "^5.0.0"
+    "airtap": "^5.0.0",
+    "tape": "^5.9.0"
   },
   "scripts": {
     "test": "node tests/index.js",
